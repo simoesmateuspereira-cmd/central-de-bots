@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-03T21:10:04",
+  "atualizado_em": "2026-12-04T01:08:33",
   "binance": {
     "nome": "Binance Testnet — Cripto",
     "tipo": "spot · conta de teste (dinheiro fictício)",
-    "saldo": 9741.52,
+    "saldo": 9894.95,
     "moeda": "USDT",
     "conta": null,
     "posicoes": [
@@ -695,7 +695,7 @@
     "campeonato": {
       "inicio": "2026-10-15T22:54:07+00:00",
       "cota_inicial": 331.5,
-      "placar_em": "2026-12-04T00:09:38+00:00",
+      "placar_em": "2026-12-04T04:08:32+00:00",
       "temporada": 2,
       "temporada_inicio": "2026-11-15T04:12:42+00:00",
       "cemiterio": [],
@@ -1694,57 +1694,57 @@
     ],
     "acoes_recentes": [
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:33",
         "acao": "APRENDIZADO",
-        "detalhe": "687 trades na memória | 1935 avaliações pós-saída | 50 hipóteses exploratórias | 0 regras alteradas"
+        "detalhe": "687 trades na memória | 1949 avaliações pós-saída | 48 hipóteses exploratórias | 0 regras alteradas"
       },
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:32",
         "acao": "PLACAR",
         "detalhe": "top 5 agentes: Rompimento Sniper 400.01 (+0.00% ❤️100) | Veloz (4h) Reversão 4h 427.90 (+6.97% ❤️100) | Tendência Ágil 500.00 (+0.00% ❤️100) | Tendência Clássica 500.00 (+0.00% ❤️100) | Tendência Forte 500.00 (+0.00% ❤️100)"
       },
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:32",
         "acao": "PLACAR TIMES",
         "detalhe": "Tendência +0.00% | Momentum +0.00% | Reversão à Média -6.44% | Rompimento -0.02% | Veloz (4h) -4.82% | Grid (lateral) +0.00%"
       },
       {
-        "quando": "2026-12-03T21:09:38",
-        "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001537"
+        "quando": "2026-12-04T01:08:32",
+        "acao": "VIDAS",
+        "detalhe": "HP já atualizado hoje — rodada intermediária, só operações"
       },
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:32",
+        "acao": "AGUARDANDO",
+        "detalhe": "500 pares sem novo candle fechado; nenhuma decisão repetida"
+      },
+      {
+        "quando": "2026-12-04T01:08:32",
+        "acao": "SEM SINAL",
+        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001531"
+      },
+      {
+        "quando": "2026-12-04T01:08:32",
         "acao": "MANTER",
-        "detalhe": "[veloz_5] DOGSUSDT LONG desde 0.00002518 | agora 0.00002509 | -0.4%"
+        "detalhe": "[veloz_5] DOGSUSDT LONG desde 0.00002518 | agora 0.00002539 | +0.8%"
       },
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:32",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] WIFUSDT @ 0.1352"
+        "detalhe": "[veloz_5] WIFUSDT @ 0.136"
       },
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:32",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] SHIBUSDT @ 0.00000351"
+        "detalhe": "[veloz_5] SHIBUSDT @ 0.00000349"
       },
       {
-        "quando": "2026-12-03T21:09:38",
+        "quando": "2026-12-04T01:08:32",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000331"
-      },
-      {
-        "quando": "2026-12-03T21:09:38",
-        "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] UNIUSDT @ 4.531"
-      },
-      {
-        "quando": "2026-12-03T21:09:38",
-        "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] NEARUSDT @ 3.489"
+        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000329"
       }
     ],
-    "ultima_execucao": "2026-12-03T21:09:38",
+    "ultima_execucao": "2026-12-04T01:08:33",
     "estrategia": "Campeonato: 5 estratégias × USDT 2.000 · risco 0,5% por trade · candles diários",
     "pares": [
       "BTCUSDT",
