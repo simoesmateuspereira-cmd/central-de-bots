@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-04T09:08:26",
+  "atualizado_em": "2026-12-04T13:08:36",
   "binance": {
     "nome": "Binance Testnet — Cripto",
     "tipo": "spot · conta de teste (dinheiro fictício)",
-    "saldo": 9905.66,
+    "saldo": 9901.33,
     "moeda": "USDT",
     "conta": null,
     "posicoes": [
@@ -548,15 +548,6 @@
         "aberta_em": "2026-12-03T16:08:31+00:00"
       },
       {
-        "par": "DOGSUSDT",
-        "estrategia": "Veloz (4h) Momentum 4h",
-        "entrada": 2.483e-05,
-        "stop": 2.292e-05,
-        "alvo": 2.877e-05,
-        "qtd": 495771.0,
-        "aberta_em": "2026-12-02T20:08:47+00:00"
-      },
-      {
         "par": "NEARUSDT",
         "estrategia": "Veloz (4h) Momentum 4h",
         "entrada": 3.488,
@@ -686,7 +677,7 @@
     "campeonato": {
       "inicio": "2026-10-15T22:54:07+00:00",
       "cota_inicial": 331.5,
-      "placar_em": "2026-12-04T12:08:25+00:00",
+      "placar_em": "2026-12-04T16:08:35+00:00",
       "temporada": 2,
       "temporada_inicio": "2026-11-15T04:12:42+00:00",
       "cemiterio": [],
@@ -891,8 +882,8 @@
         {
           "time": "veloz",
           "nome": "Veloz (4h)",
-          "equity": 1903.79,
-          "retorno_pct": -4.81,
+          "equity": 1893.74,
+          "retorno_pct": -5.31,
           "vida_media": 86.3,
           "vivos": 5,
           "total": 5
@@ -1558,17 +1549,17 @@
           "time": "veloz",
           "apelido": "Momentum 4h",
           "descricao": "laboratório rápido em candles de 4 horas",
-          "equity": 361.9,
+          "equity": 351.85,
           "cota_inicial": 400.0,
-          "retorno_pct": -9.53,
+          "retorno_pct": -12.04,
           "sharpe": -8.49,
           "max_dd": 9.54,
           "pontuacao": -8.49,
-          "posicoes_abertas": 2,
+          "posicoes_abertas": 1,
           "aberturas": 33,
           "vitorias": 1,
-          "derrotas": 30,
-          "pnl": -38.23,
+          "derrotas": 31,
+          "pnl": -48.15,
           "vida": 80.2,
           "status": "confiante",
           "morta": false,
@@ -1602,11 +1593,16 @@
     },
     "estatisticas": {
       "total_aberturas": 1011,
-      "total_fechamentos": 788,
+      "total_fechamentos": 789,
       "vitorias": 1,
-      "derrotas": 572
+      "derrotas": 573
     },
     "historico": [
+      {
+        "quando": "2026-12-04T13:08:32",
+        "acao": "FECHOU",
+        "detalhe": "[veloz_3] DOGSUSDT 495771.0 DOGS @ ~0.00002275 — stop atingido (0.00) | P&L -9.92 USDT | orderId 97434"
+      },
       {
         "quando": "2026-12-04T09:08:24",
         "acao": "ORDEM LONG",
@@ -1676,66 +1672,61 @@
         "quando": "2026-12-03T21:09:15",
         "acao": "ORDEM LONG",
         "detalhe": "[reversao_4] XRPUSDT 25.7 XRP (~21.90 USDT) @ ~0.852 | stop 0.74207143 | saída por regra | risco ~2.80 USDT ×1.5 | orderId 105021"
-      },
-      {
-        "quando": "2026-12-03T21:09:11",
-        "acao": "FECHOU",
-        "detalhe": "[reversao_4] BTCUSDT 0.00043 BTC @ ~52853.16 — stop atingido (53732.94) | P&L -3.70 USDT | orderId 567417"
       }
     ],
     "acoes_recentes": [
       {
-        "quando": "2026-12-04T09:08:26",
+        "quando": "2026-12-04T13:08:36",
         "acao": "APRENDIZADO",
-        "detalhe": "691 trades na memória | 1971 avaliações pós-saída | 49 hipóteses exploratórias | 0 regras alteradas"
+        "detalhe": "692 trades na memória | 1982 avaliações pós-saída | 49 hipóteses exploratórias | 0 regras alteradas"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "PLACAR",
         "detalhe": "top 5 agentes: Rompimento Sniper 400.01 (+0.00% ❤️100) | Veloz (4h) Reversão 4h 427.90 (+6.97% ❤️100) | Tendência Ágil 500.00 (+0.00% ❤️100) | Tendência Clássica 500.00 (+0.00% ❤️100) | Tendência Forte 500.00 (+0.00% ❤️100)"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "PLACAR TIMES",
-        "detalhe": "Tendência +0.00% | Momentum +0.00% | Reversão à Média -6.44% | Rompimento -0.02% | Veloz (4h) -4.81% | Grid (lateral) +0.00%"
+        "detalhe": "Tendência +0.00% | Momentum +0.00% | Reversão à Média -6.44% | Rompimento -0.02% | Veloz (4h) -5.31% | Grid (lateral) +0.00%"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "VIDAS",
         "detalhe": "HP já atualizado hoje — rodada intermediária, só operações"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "AGUARDANDO",
         "detalhe": "500 pares sem novo candle fechado; nenhuma decisão repetida"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001506"
+        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001495"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] DOGSUSDT @ 0.00002401"
+        "detalhe": "[veloz_5] DOGSUSDT @ 0.00002275"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] WIFUSDT @ 0.137"
+        "detalhe": "[veloz_5] WIFUSDT @ 0.1357"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] SHIBUSDT @ 0.00000341"
+        "detalhe": "[veloz_5] SHIBUSDT @ 0.00000336"
       },
       {
-        "quando": "2026-12-04T09:08:25",
+        "quando": "2026-12-04T13:08:35",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000322"
+        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000319"
       }
     ],
-    "ultima_execucao": "2026-12-04T09:08:26",
+    "ultima_execucao": "2026-12-04T13:08:36",
     "estrategia": "Campeonato: 5 estratégias × USDT 2.000 · risco 0,5% por trade · candles diários",
     "pares": [
       "BTCUSDT",
