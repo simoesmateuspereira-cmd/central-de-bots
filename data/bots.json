@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T13:08:31",
+  "atualizado_em": "2026-12-07T17:08:46",
   "binance": {
     "nome": "Binance Testnet — Cripto",
     "tipo": "spot · conta de teste (dinheiro fictício)",
@@ -695,7 +695,7 @@
     "campeonato": {
       "inicio": "2026-10-15T22:54:07+00:00",
       "cota_inicial": 331.5,
-      "placar_em": "2026-12-07T16:08:30+00:00",
+      "placar_em": "2026-12-07T20:08:44+00:00",
       "temporada": 2,
       "temporada_inicio": "2026-11-15T04:12:42+00:00",
       "cemiterio": [],
@@ -1694,57 +1694,57 @@
     ],
     "acoes_recentes": [
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:45",
         "acao": "APRENDIZADO",
-        "detalhe": "774 trades na memória | 2198 avaliações pós-saída | 48 hipóteses exploratórias | 0 regras alteradas"
+        "detalhe": "774 trades na memória | 2203 avaliações pós-saída | 47 hipóteses exploratórias | 0 regras alteradas"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "PLACAR",
         "detalhe": "top 5 agentes: Tendência Ágil 500.00 (+0.00% ❤️100) | Tendência Clássica 500.00 (+0.00% ❤️100) | Tendência Forte 500.00 (+0.00% ❤️100) | Tendência Paciente 500.00 (+0.00% ❤️100) | Tendência Longa 500.00 (+0.00% ❤️100)"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "PLACAR TIMES",
         "detalhe": "Tendência +0.00% | Momentum +0.00% | Reversão à Média -10.27% | Rompimento -0.16% | Veloz (4h) -9.67% | Grid (lateral) +0.00%"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "VIDAS",
         "detalhe": "HP já atualizado hoje — rodada intermediária, só operações"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "AGUARDANDO",
         "detalhe": "500 pares sem novo candle fechado; nenhuma decisão repetida"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001463"
+        "detalhe": "[veloz_5] FLOKIUSDT @ 0.0000145"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "SEM SINAL",
         "detalhe": "[veloz_5] DOGSUSDT @ 0.00002115"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] WIFUSDT @ 0.1257"
+        "detalhe": "[veloz_5] WIFUSDT @ 0.1244"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "SEM SINAL",
         "detalhe": "[veloz_5] SHIBUSDT @ 0.00000332"
       },
       {
-        "quando": "2026-12-07T13:08:30",
+        "quando": "2026-12-07T17:08:44",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] PEPEUSDT @ 0.0000037"
+        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000365"
       }
     ],
-    "ultima_execucao": "2026-12-07T13:08:30",
+    "ultima_execucao": "2026-12-07T17:08:45",
     "estrategia": "Campeonato: 5 estratégias × USDT 2.000 · risco 0,5% por trade · candles diários",
     "pares": [
       "BTCUSDT",
