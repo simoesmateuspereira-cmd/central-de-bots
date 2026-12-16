@@ -1,12 +1,525 @@
 {
-  "atualizado_em": "2026-12-15T17:08:45",
+  "atualizado_em": "2026-12-15T21:10:32",
   "binance": {
     "nome": "Binance Testnet — Cripto",
     "tipo": "spot · conta de teste (dinheiro fictício)",
-    "saldo": 10516.21,
+    "saldo": 10451.8,
     "moeda": "USDT",
     "conta": null,
     "posicoes": [
+      {
+        "par": "BNBUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 429.82,
+        "stop": 364.63142857,
+        "alvo": null,
+        "qtd": 0.045,
+        "aberta_em": "2026-12-16T00:08:26+00:00"
+      },
+      {
+        "par": "SOLUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 54.83,
+        "stop": 44.95714286,
+        "alvo": null,
+        "qtd": 0.302,
+        "aberta_em": "2026-12-16T00:08:28+00:00"
+      },
+      {
+        "par": "XRPUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 0.7387,
+        "stop": 0.62858571,
+        "alvo": null,
+        "qtd": 26.6,
+        "aberta_em": "2026-12-16T00:08:30+00:00"
+      },
+      {
+        "par": "ADAUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 0.1193,
+        "stop": 0.10097143,
+        "alvo": null,
+        "qtd": 161.5,
+        "aberta_em": "2026-12-16T00:08:31+00:00"
+      },
+      {
+        "par": "DOGEUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 0.04407,
+        "stop": 0.03647714,
+        "alvo": null,
+        "qtd": 390.0,
+        "aberta_em": "2026-12-16T00:08:33+00:00"
+      },
+      {
+        "par": "LINKUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 6.898,
+        "stop": 5.84414286,
+        "alvo": null,
+        "qtd": 2.77,
+        "aberta_em": "2026-12-16T00:08:35+00:00"
+      },
+      {
+        "par": "ATOMUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 0.924,
+        "stop": 0.78028571,
+        "alvo": null,
+        "qtd": 20.3,
+        "aberta_em": "2026-12-16T00:08:36+00:00"
+      },
+      {
+        "par": "WIFUSDT",
+        "estrategia": "Reversão à Média Cirúrgica",
+        "entrada": 0.0991,
+        "stop": 0.07657143,
+        "alvo": null,
+        "qtd": 131.98,
+        "aberta_em": "2026-12-16T00:08:38+00:00"
+      },
+      {
+        "par": "BTCUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 44231.95,
+        "stop": 36496.15,
+        "alvo": null,
+        "qtd": 0.00038,
+        "aberta_em": "2026-12-16T00:08:39+00:00"
+      },
+      {
+        "par": "BNBUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 429.7,
+        "stop": 364.63142857,
+        "alvo": null,
+        "qtd": 0.045,
+        "aberta_em": "2026-12-16T00:08:41+00:00"
+      },
+      {
+        "par": "SOLUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 54.81,
+        "stop": 44.95714286,
+        "alvo": null,
+        "qtd": 0.302,
+        "aberta_em": "2026-12-16T00:08:43+00:00"
+      },
+      {
+        "par": "XRPUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 0.7387,
+        "stop": 0.62858571,
+        "alvo": null,
+        "qtd": 26.6,
+        "aberta_em": "2026-12-16T00:08:44+00:00"
+      },
+      {
+        "par": "ADAUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 0.1192,
+        "stop": 0.10097143,
+        "alvo": null,
+        "qtd": 161.6,
+        "aberta_em": "2026-12-16T00:08:46+00:00"
+      },
+      {
+        "par": "DOGEUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 0.04404,
+        "stop": 0.03647714,
+        "alvo": null,
+        "qtd": 391.0,
+        "aberta_em": "2026-12-16T00:08:47+00:00"
+      },
+      {
+        "par": "LINKUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 6.898,
+        "stop": 5.84414286,
+        "alvo": null,
+        "qtd": 2.77,
+        "aberta_em": "2026-12-16T00:08:49+00:00"
+      },
+      {
+        "par": "DOTUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 0.533,
+        "stop": 0.44057143,
+        "alvo": null,
+        "qtd": 32.19,
+        "aberta_em": "2026-12-16T00:08:51+00:00"
+      },
+      {
+        "par": "ATOMUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 0.924,
+        "stop": 0.78028571,
+        "alvo": null,
+        "qtd": 20.3,
+        "aberta_em": "2026-12-16T00:08:52+00:00"
+      },
+      {
+        "par": "NEARUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 2.322,
+        "stop": 1.72385714,
+        "alvo": null,
+        "qtd": 4.9,
+        "aberta_em": "2026-12-16T00:08:54+00:00"
+      },
+      {
+        "par": "UNIUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 3.784,
+        "stop": 3.10071429,
+        "alvo": null,
+        "qtd": 4.3,
+        "aberta_em": "2026-12-16T00:08:56+00:00"
+      },
+      {
+        "par": "WIFUSDT",
+        "estrategia": "Reversão à Média Clássica",
+        "entrada": 0.099,
+        "stop": 0.07657143,
+        "alvo": null,
+        "qtd": 132.12,
+        "aberta_em": "2026-12-16T00:08:57+00:00"
+      },
+      {
+        "par": "BTCUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 44249.41,
+        "stop": 36496.15,
+        "alvo": null,
+        "qtd": 0.00038,
+        "aberta_em": "2026-12-16T00:08:59+00:00"
+      },
+      {
+        "par": "ETHUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 1377.69,
+        "stop": 1152.83571429,
+        "alvo": null,
+        "qtd": 0.0131,
+        "aberta_em": "2026-12-16T00:09:00+00:00"
+      },
+      {
+        "par": "BNBUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 429.75,
+        "stop": 364.63142857,
+        "alvo": null,
+        "qtd": 0.045,
+        "aberta_em": "2026-12-16T00:09:02+00:00"
+      },
+      {
+        "par": "SOLUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 54.84,
+        "stop": 44.95714286,
+        "alvo": null,
+        "qtd": 0.302,
+        "aberta_em": "2026-12-16T00:09:04+00:00"
+      },
+      {
+        "par": "XRPUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 0.7385,
+        "stop": 0.62858571,
+        "alvo": null,
+        "qtd": 26.6,
+        "aberta_em": "2026-12-16T00:09:05+00:00"
+      },
+      {
+        "par": "ADAUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 0.1193,
+        "stop": 0.10097143,
+        "alvo": null,
+        "qtd": 161.5,
+        "aberta_em": "2026-12-16T00:09:07+00:00"
+      },
+      {
+        "par": "DOGEUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 0.04405,
+        "stop": 0.03647714,
+        "alvo": null,
+        "qtd": 390.0,
+        "aberta_em": "2026-12-16T00:09:09+00:00"
+      },
+      {
+        "par": "AVAXUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 5.481,
+        "stop": 4.69242857,
+        "alvo": null,
+        "qtd": 3.72,
+        "aberta_em": "2026-12-16T00:09:10+00:00"
+      },
+      {
+        "par": "LINKUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 6.896,
+        "stop": 5.84414286,
+        "alvo": null,
+        "qtd": 2.77,
+        "aberta_em": "2026-12-16T00:09:12+00:00"
+      },
+      {
+        "par": "DOTUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 0.532,
+        "stop": 0.44057143,
+        "alvo": null,
+        "qtd": 32.27,
+        "aberta_em": "2026-12-16T00:09:13+00:00"
+      },
+      {
+        "par": "ATOMUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 0.925,
+        "stop": 0.78028571,
+        "alvo": null,
+        "qtd": 20.29,
+        "aberta_em": "2026-12-16T00:09:15+00:00"
+      },
+      {
+        "par": "NEARUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 2.323,
+        "stop": 1.72385714,
+        "alvo": null,
+        "qtd": 4.9,
+        "aberta_em": "2026-12-16T00:09:17+00:00"
+      },
+      {
+        "par": "UNIUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 3.783,
+        "stop": 3.10071429,
+        "alvo": null,
+        "qtd": 4.3,
+        "aberta_em": "2026-12-16T00:09:18+00:00"
+      },
+      {
+        "par": "SHIBUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 3.15e-06,
+        "stop": 2.68e-06,
+        "alvo": null,
+        "qtd": 6857142.0,
+        "aberta_em": "2026-12-16T00:09:20+00:00"
+      },
+      {
+        "par": "WIFUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 0.0991,
+        "stop": 0.07657143,
+        "alvo": null,
+        "qtd": 131.98,
+        "aberta_em": "2026-12-16T00:09:22+00:00"
+      },
+      {
+        "par": "DOGSUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 1.901e-05,
+        "stop": 1.375e-05,
+        "alvo": null,
+        "qtd": 564965.0,
+        "aberta_em": "2026-12-16T00:09:23+00:00"
+      },
+      {
+        "par": "FLOKIUSDT",
+        "estrategia": "Reversão à Média Agressiva",
+        "entrada": 1.374e-05,
+        "stop": 1.15e-05,
+        "alvo": null,
+        "qtd": 1315866.0,
+        "aberta_em": "2026-12-16T00:09:25+00:00"
+      },
+      {
+        "par": "BTCUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 44200.01,
+        "stop": 36496.15,
+        "alvo": null,
+        "qtd": 0.00038,
+        "aberta_em": "2026-12-16T00:09:27+00:00"
+      },
+      {
+        "par": "BNBUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 429.59,
+        "stop": 364.63142857,
+        "alvo": null,
+        "qtd": 0.045,
+        "aberta_em": "2026-12-16T00:09:28+00:00"
+      },
+      {
+        "par": "SOLUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 54.78,
+        "stop": 44.95714286,
+        "alvo": null,
+        "qtd": 0.302,
+        "aberta_em": "2026-12-16T00:09:30+00:00"
+      },
+      {
+        "par": "XRPUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 0.7379,
+        "stop": 0.62858571,
+        "alvo": null,
+        "qtd": 26.7,
+        "aberta_em": "2026-12-16T00:09:32+00:00"
+      },
+      {
+        "par": "ADAUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 0.1192,
+        "stop": 0.10097143,
+        "alvo": null,
+        "qtd": 161.6,
+        "aberta_em": "2026-12-16T00:09:33+00:00"
+      },
+      {
+        "par": "DOGEUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 0.044,
+        "stop": 0.03647714,
+        "alvo": null,
+        "qtd": 391.0,
+        "aberta_em": "2026-12-16T00:09:35+00:00"
+      },
+      {
+        "par": "LINKUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 6.896,
+        "stop": 5.84414286,
+        "alvo": null,
+        "qtd": 2.77,
+        "aberta_em": "2026-12-16T00:09:37+00:00"
+      },
+      {
+        "par": "DOTUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 0.532,
+        "stop": 0.44057143,
+        "alvo": null,
+        "qtd": 32.27,
+        "aberta_em": "2026-12-16T00:09:38+00:00"
+      },
+      {
+        "par": "ATOMUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 0.925,
+        "stop": 0.78028571,
+        "alvo": null,
+        "qtd": 20.29,
+        "aberta_em": "2026-12-16T00:09:40+00:00"
+      },
+      {
+        "par": "NEARUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 2.323,
+        "stop": 1.72385714,
+        "alvo": null,
+        "qtd": 4.9,
+        "aberta_em": "2026-12-16T00:09:42+00:00"
+      },
+      {
+        "par": "UNIUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 3.782,
+        "stop": 3.10071429,
+        "alvo": null,
+        "qtd": 4.3,
+        "aberta_em": "2026-12-16T00:09:43+00:00"
+      },
+      {
+        "par": "WIFUSDT",
+        "estrategia": "Reversão à Média Rápida",
+        "entrada": 0.0991,
+        "stop": 0.07657143,
+        "alvo": null,
+        "qtd": 132.08,
+        "aberta_em": "2026-12-16T00:09:45+00:00"
+      },
+      {
+        "par": "BNBUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 429.59,
+        "stop": 364.63142857,
+        "alvo": null,
+        "qtd": 0.045,
+        "aberta_em": "2026-12-16T00:09:46+00:00"
+      },
+      {
+        "par": "SOLUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 54.82,
+        "stop": 44.95714286,
+        "alvo": null,
+        "qtd": 0.302,
+        "aberta_em": "2026-12-16T00:09:48+00:00"
+      },
+      {
+        "par": "XRPUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 0.738,
+        "stop": 0.62858571,
+        "alvo": null,
+        "qtd": 26.6,
+        "aberta_em": "2026-12-16T00:09:50+00:00"
+      },
+      {
+        "par": "ADAUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 0.1192,
+        "stop": 0.10097143,
+        "alvo": null,
+        "qtd": 161.6,
+        "aberta_em": "2026-12-16T00:09:51+00:00"
+      },
+      {
+        "par": "DOGEUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 0.04401,
+        "stop": 0.03647714,
+        "alvo": null,
+        "qtd": 391.0,
+        "aberta_em": "2026-12-16T00:09:53+00:00"
+      },
+      {
+        "par": "LINKUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 6.899,
+        "stop": 5.84414286,
+        "alvo": null,
+        "qtd": 2.77,
+        "aberta_em": "2026-12-16T00:09:55+00:00"
+      },
+      {
+        "par": "ATOMUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 0.925,
+        "stop": 0.78028571,
+        "alvo": null,
+        "qtd": 20.28,
+        "aberta_em": "2026-12-16T00:09:57+00:00"
+      },
+      {
+        "par": "WIFUSDT",
+        "estrategia": "Reversão à Média Precisa",
+        "entrada": 0.0992,
+        "stop": 0.07657143,
+        "alvo": null,
+        "qtd": 131.85,
+        "aberta_em": "2026-12-16T00:09:58+00:00"
+      },
       {
         "par": "DOGSUSDT",
         "estrategia": "Veloz (4h) Reversão 4h",
@@ -42,6 +555,15 @@
         "alvo": null,
         "qtd": 461.43,
         "aberta_em": "2026-12-15T20:08:35+00:00"
+      },
+      {
+        "par": "BTCUSDT",
+        "estrategia": "Veloz (4h) Reversão 4h",
+        "entrada": 44202.94,
+        "stop": 42187.65857143,
+        "alvo": null,
+        "qtd": 0.0014,
+        "aberta_em": "2026-12-16T00:10:00+00:00"
       },
       {
         "par": "TRXUSDT",
@@ -132,12 +654,39 @@
         "alvo": null,
         "qtd": 7181818.0,
         "aberta_em": "2026-12-15T12:08:40+00:00"
+      },
+      {
+        "par": "LINKUSDT",
+        "estrategia": "Veloz (4h) Grid 4h",
+        "entrada": 6.896,
+        "stop": 6.65472,
+        "alvo": null,
+        "qtd": 5.42,
+        "aberta_em": "2026-12-16T00:10:02+00:00"
+      },
+      {
+        "par": "DOTUSDT",
+        "estrategia": "Veloz (4h) Grid 4h",
+        "entrada": 0.532,
+        "stop": 0.51264,
+        "alvo": null,
+        "qtd": 70.28,
+        "aberta_em": "2026-12-16T00:10:04+00:00"
+      },
+      {
+        "par": "SHIBUSDT",
+        "estrategia": "Veloz (4h) Grid 4h",
+        "entrada": 3.2e-06,
+        "stop": 2.99e-06,
+        "alvo": null,
+        "qtd": 1084375.0,
+        "aberta_em": "2026-12-16T00:10:06+00:00"
       }
     ],
     "campeonato": {
       "inicio": "2026-10-15T22:54:07+00:00",
       "cota_inicial": 331.5,
-      "placar_em": "2026-12-15T20:08:44+00:00",
+      "placar_em": "2026-12-16T00:10:06+00:00",
       "temporada": 3,
       "temporada_inicio": "2026-12-15T08:11:40+00:00",
       "cemiterio": [],
@@ -474,8 +1023,8 @@
         {
           "time": "reversao",
           "nome": "Reversão à Média",
-          "equity": 2400.0,
-          "retorno_pct": 0.0,
+          "equity": 2403.11,
+          "retorno_pct": 0.13,
           "vida_media": 100.0,
           "vivos": 6,
           "total": 6
@@ -490,19 +1039,19 @@
           "total": 6
         },
         {
-          "time": "veloz",
-          "nome": "Veloz (4h)",
-          "equity": 2004.57,
-          "retorno_pct": 0.23,
+          "time": "rompimento",
+          "nome": "Rompimento",
+          "equity": 2000.0,
+          "retorno_pct": 0.0,
           "vida_media": 100.0,
           "vivos": 5,
           "total": 5
         },
         {
-          "time": "rompimento",
-          "nome": "Rompimento",
-          "equity": 2000.0,
-          "retorno_pct": 0.0,
+          "time": "veloz",
+          "nome": "Veloz (4h)",
+          "equity": 1995.59,
+          "retorno_pct": -0.22,
           "vida_media": 100.0,
           "vivos": 5,
           "total": 5
@@ -519,22 +1068,22 @@
       ],
       "placar": [
         {
-          "key": "veloz_4",
-          "nome": "Veloz (4h) Grid 4h",
-          "time": "veloz",
-          "apelido": "Grid 4h",
-          "descricao": "laboratório rápido em candles de 4 horas",
-          "equity": 402.61,
+          "key": "reversao_2",
+          "nome": "Reversão à Média Clássica",
+          "time": "reversao",
+          "apelido": "Clássica",
+          "descricao": "RSI baixo e preço descontado vs SMA20",
+          "equity": 400.72,
           "cota_inicial": 400.0,
-          "retorno_pct": 0.65,
+          "retorno_pct": 0.18,
           "sharpe": null,
           "max_dd": 0.0,
-          "pontuacao": 0.07,
-          "posicoes_abertas": 9,
-          "aberturas": 11,
-          "vitorias": 2,
+          "pontuacao": 0.02,
+          "posicoes_abertas": 12,
+          "aberturas": 12,
+          "vitorias": 0,
           "derrotas": 0,
-          "pnl": 2.87,
+          "pnl": 0.0,
           "vida": 100.0,
           "status": "confiante",
           "morta": false,
@@ -542,22 +1091,91 @@
           "repasses": 0
         },
         {
-          "key": "veloz_1",
-          "nome": "Veloz (4h) Reversão 4h",
-          "time": "veloz",
-          "apelido": "Reversão 4h",
-          "descricao": "laboratório rápido em candles de 4 horas",
-          "equity": 402.55,
+          "key": "reversao_3",
+          "nome": "Reversão à Média Agressiva",
+          "time": "reversao",
+          "apelido": "Agressiva",
+          "descricao": "RSI baixo e preço descontado vs SMA20",
+          "equity": 400.64,
           "cota_inicial": 400.0,
-          "retorno_pct": 0.64,
+          "retorno_pct": 0.16,
           "sharpe": null,
           "max_dd": 0.0,
-          "pontuacao": 0.06,
-          "posicoes_abertas": 4,
-          "aberturas": 5,
+          "pontuacao": 0.02,
+          "posicoes_abertas": 17,
+          "aberturas": 17,
           "vitorias": 0,
-          "derrotas": 1,
-          "pnl": -3.21,
+          "derrotas": 0,
+          "pnl": 0.0,
+          "vida": 100.0,
+          "status": "confiante",
+          "morta": false,
+          "geracao": 1,
+          "repasses": 0
+        },
+        {
+          "key": "reversao_4",
+          "nome": "Reversão à Média Rápida",
+          "time": "reversao",
+          "apelido": "Rápida",
+          "descricao": "RSI baixo e preço descontado vs SMA20",
+          "equity": 400.79,
+          "cota_inicial": 400.0,
+          "retorno_pct": 0.2,
+          "sharpe": null,
+          "max_dd": 0.0,
+          "pontuacao": 0.02,
+          "posicoes_abertas": 12,
+          "aberturas": 12,
+          "vitorias": 0,
+          "derrotas": 0,
+          "pnl": 0.0,
+          "vida": 100.0,
+          "status": "confiante",
+          "morta": false,
+          "geracao": 1,
+          "repasses": 0
+        },
+        {
+          "key": "reversao_1",
+          "nome": "Reversão à Média Cirúrgica",
+          "time": "reversao",
+          "apelido": "Cirúrgica",
+          "descricao": "RSI baixo e preço descontado vs SMA20",
+          "equity": 400.46,
+          "cota_inicial": 400.0,
+          "retorno_pct": 0.12,
+          "sharpe": null,
+          "max_dd": 0.0,
+          "pontuacao": 0.01,
+          "posicoes_abertas": 8,
+          "aberturas": 8,
+          "vitorias": 0,
+          "derrotas": 0,
+          "pnl": 0.0,
+          "vida": 100.0,
+          "status": "confiante",
+          "morta": false,
+          "geracao": 1,
+          "repasses": 0
+        },
+        {
+          "key": "reversao_6",
+          "nome": "Reversão à Média Precisa",
+          "time": "reversao",
+          "apelido": "Precisa",
+          "descricao": "RSI baixo e preço descontado vs SMA20",
+          "equity": 400.5,
+          "cota_inicial": 400.0,
+          "retorno_pct": 0.12,
+          "sharpe": null,
+          "max_dd": 0.0,
+          "pontuacao": 0.01,
+          "posicoes_abertas": 8,
+          "aberturas": 8,
+          "vitorias": 0,
+          "derrotas": 0,
+          "pnl": 0.0,
           "vida": 100.0,
           "status": "confiante",
           "morta": false,
@@ -680,125 +1298,10 @@
           "repasses": 0
         },
         {
-          "key": "reversao_1",
-          "nome": "Reversão à Média Cirúrgica",
-          "time": "reversao",
-          "apelido": "Cirúrgica",
-          "descricao": "RSI baixo e preço descontado vs SMA20",
-          "equity": 400.0,
-          "cota_inicial": 400.0,
-          "retorno_pct": 0.0,
-          "sharpe": null,
-          "max_dd": 0.0,
-          "pontuacao": 0.0,
-          "posicoes_abertas": 0,
-          "aberturas": 0,
-          "vitorias": 0,
-          "derrotas": 0,
-          "pnl": 0.0,
-          "vida": 100.0,
-          "status": "confiante",
-          "morta": false,
-          "geracao": 1,
-          "repasses": 0
-        },
-        {
-          "key": "reversao_2",
-          "nome": "Reversão à Média Clássica",
-          "time": "reversao",
-          "apelido": "Clássica",
-          "descricao": "RSI baixo e preço descontado vs SMA20",
-          "equity": 400.0,
-          "cota_inicial": 400.0,
-          "retorno_pct": 0.0,
-          "sharpe": null,
-          "max_dd": 0.0,
-          "pontuacao": 0.0,
-          "posicoes_abertas": 0,
-          "aberturas": 0,
-          "vitorias": 0,
-          "derrotas": 0,
-          "pnl": 0.0,
-          "vida": 100.0,
-          "status": "confiante",
-          "morta": false,
-          "geracao": 1,
-          "repasses": 0
-        },
-        {
-          "key": "reversao_3",
-          "nome": "Reversão à Média Agressiva",
-          "time": "reversao",
-          "apelido": "Agressiva",
-          "descricao": "RSI baixo e preço descontado vs SMA20",
-          "equity": 400.0,
-          "cota_inicial": 400.0,
-          "retorno_pct": 0.0,
-          "sharpe": null,
-          "max_dd": 0.0,
-          "pontuacao": 0.0,
-          "posicoes_abertas": 0,
-          "aberturas": 0,
-          "vitorias": 0,
-          "derrotas": 0,
-          "pnl": 0.0,
-          "vida": 100.0,
-          "status": "confiante",
-          "morta": false,
-          "geracao": 1,
-          "repasses": 0
-        },
-        {
-          "key": "reversao_4",
-          "nome": "Reversão à Média Rápida",
-          "time": "reversao",
-          "apelido": "Rápida",
-          "descricao": "RSI baixo e preço descontado vs SMA20",
-          "equity": 400.0,
-          "cota_inicial": 400.0,
-          "retorno_pct": 0.0,
-          "sharpe": null,
-          "max_dd": 0.0,
-          "pontuacao": 0.0,
-          "posicoes_abertas": 0,
-          "aberturas": 0,
-          "vitorias": 0,
-          "derrotas": 0,
-          "pnl": 0.0,
-          "vida": 100.0,
-          "status": "confiante",
-          "morta": false,
-          "geracao": 1,
-          "repasses": 0
-        },
-        {
           "key": "reversao_5",
           "nome": "Reversão à Média Profunda",
           "time": "reversao",
           "apelido": "Profunda",
-          "descricao": "RSI baixo e preço descontado vs SMA20",
-          "equity": 400.0,
-          "cota_inicial": 400.0,
-          "retorno_pct": 0.0,
-          "sharpe": null,
-          "max_dd": 0.0,
-          "pontuacao": 0.0,
-          "posicoes_abertas": 0,
-          "aberturas": 0,
-          "vitorias": 0,
-          "derrotas": 0,
-          "pnl": 0.0,
-          "vida": 100.0,
-          "status": "confiante",
-          "morta": false,
-          "geracao": 1,
-          "repasses": 0
-        },
-        {
-          "key": "reversao_6",
-          "nome": "Reversão à Média Precisa",
-          "time": "reversao",
-          "apelido": "Precisa",
           "descricao": "RSI baixo e preço descontado vs SMA20",
           "equity": 400.0,
           "cota_inicial": 400.0,
@@ -1191,9 +1694,9 @@
           "time": "veloz",
           "apelido": "Rompimento 4h",
           "descricao": "laboratório rápido em candles de 4 horas",
-          "equity": 399.41,
+          "equity": 399.66,
           "cota_inicial": 400.0,
-          "retorno_pct": -0.15,
+          "retorno_pct": -0.09,
           "sharpe": null,
           "max_dd": 0.0,
           "pontuacao": -0.01,
@@ -1207,145 +1710,191 @@
           "morta": false,
           "geracao": 1,
           "repasses": 0
+        },
+        {
+          "key": "veloz_4",
+          "nome": "Veloz (4h) Grid 4h",
+          "time": "veloz",
+          "apelido": "Grid 4h",
+          "descricao": "laboratório rápido em candles de 4 horas",
+          "equity": 398.92,
+          "cota_inicial": 400.0,
+          "retorno_pct": -0.27,
+          "sharpe": null,
+          "max_dd": 0.0,
+          "pontuacao": -0.03,
+          "posicoes_abertas": 12,
+          "aberturas": 14,
+          "vitorias": 2,
+          "derrotas": 0,
+          "pnl": 2.87,
+          "vida": 100.0,
+          "status": "confiante",
+          "morta": false,
+          "geracao": 1,
+          "repasses": 0
+        },
+        {
+          "key": "veloz_1",
+          "nome": "Veloz (4h) Reversão 4h",
+          "time": "veloz",
+          "apelido": "Reversão 4h",
+          "descricao": "laboratório rápido em candles de 4 horas",
+          "equity": 397.01,
+          "cota_inicial": 400.0,
+          "retorno_pct": -0.75,
+          "sharpe": null,
+          "max_dd": 0.0,
+          "pontuacao": -0.07,
+          "posicoes_abertas": 5,
+          "aberturas": 6,
+          "vitorias": 0,
+          "derrotas": 1,
+          "pnl": -3.21,
+          "vida": 100.0,
+          "status": "confiante",
+          "morta": false,
+          "geracao": 1,
+          "repasses": 0
         }
       ]
     },
     "estatisticas": {
-      "total_aberturas": 1206,
+      "total_aberturas": 1267,
       "total_fechamentos": 927,
       "vitorias": 4,
       "derrotas": 663
     },
     "historico": [
       {
-        "quando": "2026-12-15T17:08:43",
-        "acao": "FECHOU",
-        "detalhe": "[veloz_4] LTCUSDT 0.97 LTC @ ~40.23 — regra de saída | P&L +1.81 USDT | orderId 504913"
-      },
-      {
-        "quando": "2026-12-15T17:08:40",
-        "acao": "FECHOU",
-        "detalhe": "[veloz_4] LINKUSDT 5.4 LINK @ ~7.135 — regra de saída | P&L +1.06 USDT | orderId 722774"
-      },
-      {
-        "quando": "2026-12-15T17:08:37",
+        "quando": "2026-12-15T21:10:06",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_2] TRXUSDT 344.8 TRX (~96.61 USDT) @ ~0.2802 | stop 0.2773 | alvo 0.28745 | risco ~1.00 USDT ×0.5 | orderId 97517"
+        "detalhe": "[veloz_4] SHIBUSDT 1084375.0 SHIB (~3.47 USDT) @ ~0.0000032 | stop 0.0000029856 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 33776"
       },
       {
-        "quando": "2026-12-15T17:08:35",
+        "quando": "2026-12-15T21:10:04",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_1] WIFUSDT 461.43 WIF (~45.59 USDT) @ ~0.0988 | stop 0.092214286 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 184852"
+        "detalhe": "[veloz_4] DOTUSDT 70.28 DOT (~37.39 USDT) @ ~0.532 | stop 0.51264 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 161728"
       },
       {
-        "quando": "2026-12-15T13:08:27",
-        "acao": "FECHOU",
-        "detalhe": "[veloz_1] WIFUSDT 563.31 WIF @ ~0.0992 — stop atingido (0.10) | P&L -3.21 USDT | orderId 181739"
-      },
-      {
-        "quando": "2026-12-15T13:08:25",
+        "quando": "2026-12-15T21:10:02",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_1] NEARUSDT 21.3 NEAR (~48.63 USDT) @ ~2.283 | stop 2.132 | saída por regra | risco ~3.02 USDT ×1.5 | orderId 532817"
+        "detalhe": "[veloz_4] LINKUSDT 5.42 LINK (~37.38 USDT) @ ~6.896 | stop 6.65472 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 730377"
       },
       {
-        "quando": "2026-12-15T13:08:22",
+        "quando": "2026-12-15T21:10:00",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_1] DOGEUSDT 1591.0 DOGE (~71.09 USDT) @ ~0.04468 | stop 0.042741429 | saída por regra | risco ~3.01 USDT ×1.5 | orderId 495873"
+        "detalhe": "[veloz_1] BTCUSDT 0.0014 BTC (~61.88 USDT) @ ~44202.94 | stop 42187.659 | saída por regra | risco ~2.98 USDT ×1.5 | orderId 4862773"
       },
       {
-        "quando": "2026-12-15T09:08:40",
+        "quando": "2026-12-15T21:09:58",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] PEPEUSDT 7181818.0 PEPE (~25.28 USDT) @ ~0.00000352 | stop 0.00000336 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 23967"
+        "detalhe": "[reversao_6] WIFUSDT 131.85 WIF (~13.08 USDT) @ ~0.0992 | stop 0.076571429 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 187997"
       },
       {
-        "quando": "2026-12-15T09:08:38",
+        "quando": "2026-12-15T21:09:57",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] LTCUSDT 0.97 LTC (~37.45 USDT) @ ~38.61 | stop 37.0272 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 490226"
+        "detalhe": "[reversao_6] ATOMUSDT 20.28 ATOM (~18.76 USDT) @ ~0.925 | stop 0.78028571 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 103159"
       },
       {
-        "quando": "2026-12-15T09:08:37",
+        "quando": "2026-12-15T21:09:55",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] LINKUSDT 5.4 LINK (~37.46 USDT) @ ~6.937 | stop 6.63264 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 704513"
+        "detalhe": "[reversao_6] LINKUSDT 2.77 LINK (~19.11 USDT) @ ~6.899 | stop 5.8441429 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 730370"
       },
       {
-        "quando": "2026-12-15T09:08:35",
+        "quando": "2026-12-15T21:09:53",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] AVAXUSDT 6.77 AVAX (~37.45 USDT) @ ~5.532 | stop 5.29152 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 538180"
+        "detalhe": "[reversao_6] DOGEUSDT 391.0 DOGE (~17.21 USDT) @ ~0.04401 | stop 0.036477143 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 506551"
       },
       {
-        "quando": "2026-12-15T09:08:34",
+        "quando": "2026-12-15T21:09:51",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] DOGEUSDT 829.0 DOGE (~37.41 USDT) @ ~0.04513 | stop 0.0431904 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 488985"
+        "detalhe": "[reversao_6] ADAUSDT 161.6 ADA (~19.26 USDT) @ ~0.1192 | stop 0.10097143 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 245823"
       },
       {
-        "quando": "2026-12-15T09:08:32",
+        "quando": "2026-12-15T21:09:50",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] ADAUSDT 311.2 ADA (~37.50 USDT) @ ~0.1205 | stop 0.115008 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 236176"
+        "detalhe": "[reversao_6] XRPUSDT 26.6 XRP (~19.63 USDT) @ ~0.738 | stop 0.62858571 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 796692"
       },
       {
-        "quando": "2026-12-15T09:08:30",
+        "quando": "2026-12-15T21:09:48",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] XRPUSDT 49.9 XRP (~37.53 USDT) @ ~0.7521 | stop 0.719328 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 771849"
+        "detalhe": "[reversao_6] SOLUSDT 0.302 SOL (~16.56 USDT) @ ~54.82 | stop 44.957143 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 920940"
       },
       {
-        "quando": "2026-12-15T09:08:29",
+        "quando": "2026-12-15T21:09:46",
         "acao": "ORDEM LONG",
-        "detalhe": "[veloz_4] SOLUSDT 0.671 SOL (~37.52 USDT) @ ~55.92 | stop 53.472 | saída por regra | risco ~1.50 USDT ×0.75 | orderId 897576"
+        "detalhe": "[reversao_6] BNBUSDT 0.045 BNB (~19.33 USDT) @ ~429.59 | stop 364.63143 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 2527995"
+      },
+      {
+        "quando": "2026-12-15T21:09:45",
+        "acao": "ORDEM LONG",
+        "detalhe": "[reversao_4] WIFUSDT 132.08 WIF (~13.09 USDT) @ ~0.0991 | stop 0.076571429 | saída por regra | risco ~3.01 USDT ×1.5 | orderId 187991"
+      },
+      {
+        "quando": "2026-12-15T21:09:43",
+        "acao": "ORDEM LONG",
+        "detalhe": "[reversao_4] UNIUSDT 4.3 UNI (~16.26 USDT) @ ~3.782 | stop 3.1007143 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 479777"
+      },
+      {
+        "quando": "2026-12-15T21:09:42",
+        "acao": "ORDEM LONG",
+        "detalhe": "[reversao_4] NEARUSDT 4.9 NEAR (~11.38 USDT) @ ~2.323 | stop 1.7238571 | saída por regra | risco ~3.00 USDT ×1.5 | orderId 542240"
       }
     ],
     "acoes_recentes": [
       {
-        "quando": "2026-12-15T17:08:45",
+        "quando": "2026-12-15T21:10:07",
         "acao": "APRENDIZADO",
-        "detalhe": "936 trades na memória | 2483 avaliações pós-saída | 52 hipóteses exploratórias | 0 regras alteradas"
+        "detalhe": "936 trades na memória | 2514 avaliações pós-saída | 51 hipóteses exploratórias | 0 regras alteradas"
       },
       {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "PLACAR",
-        "detalhe": "top 5 agentes: Veloz (4h) Grid 4h 402.61 (+0.65% ❤️100) | Veloz (4h) Reversão 4h 402.55 (+0.64% ❤️100) | Tendência Ágil 500.00 (+0.00% ❤️100) | Tendência Clássica 500.00 (+0.00% ❤️100) | Tendência Forte 500.00 (+0.00% ❤️100)"
+        "detalhe": "top 5 agentes: Reversão à Média Clássica 400.72 (+0.18% ❤️100) | Reversão à Média Agressiva 400.64 (+0.16% ❤️100) | Reversão à Média Rápida 400.79 (+0.20% ❤️100) | Reversão à Média Cirúrgica 400.46 (+0.12% ❤️100) | Reversão à Média Precisa 400.50 (+0.12% ❤️100)"
       },
       {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "PLACAR TIMES",
-        "detalhe": "Tendência +0.00% | Reversão à Média +0.00% | Momentum +0.00% | Veloz (4h) +0.23% | Rompimento +0.00% | Grid (lateral) +0.00%"
+        "detalhe": "Tendência +0.00% | Reversão à Média +0.13% | Momentum +0.00% | Rompimento +0.00% | Veloz (4h) -0.22% | Grid (lateral) +0.00%"
       },
       {
-        "quando": "2026-12-15T17:08:44",
-        "acao": "VIDAS",
-        "detalhe": "HP já atualizado hoje — rodada intermediária, só operações"
-      },
-      {
-        "quando": "2026-12-15T17:08:44",
-        "acao": "AGUARDANDO",
-        "detalhe": "500 pares sem novo candle fechado; nenhuma decisão repetida"
-      },
-      {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001386"
+        "detalhe": "[veloz_5] FLOKIUSDT @ 0.00001379"
       },
       {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] DOGSUSDT @ 0.00001916"
+        "detalhe": "[veloz_5] DOGSUSDT @ 0.00001908"
       },
       {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] WIFUSDT @ 0.0987"
+        "detalhe": "[veloz_5] WIFUSDT @ 0.0994"
       },
       {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] SHIBUSDT @ 0.00000316"
+        "detalhe": "[veloz_5] SHIBUSDT @ 0.00000311"
       },
       {
-        "quando": "2026-12-15T17:08:44",
+        "quando": "2026-12-15T21:10:06",
         "acao": "SEM SINAL",
-        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000348"
+        "detalhe": "[veloz_5] PEPEUSDT @ 0.00000347"
+      },
+      {
+        "quando": "2026-12-15T21:10:06",
+        "acao": "SEM SINAL",
+        "detalhe": "[veloz_5] UNIUSDT @ 3.802"
+      },
+      {
+        "quando": "2026-12-15T21:10:06",
+        "acao": "SEM SINAL",
+        "detalhe": "[veloz_5] NEARUSDT @ 2.335"
       }
     ],
-    "ultima_execucao": "2026-12-15T17:08:45",
+    "ultima_execucao": "2026-12-15T21:10:07",
     "estrategia": "Campeonato: 5 estratégias × USDT 2.000 · risco 0,5% por trade · candles diários",
     "pares": [
       "BTCUSDT",
@@ -1380,23 +1929,23 @@
     "cotacoes": [
       {
         "par": "USDJPY",
-        "preco": "161.74700"
+        "preco": "161.74500"
       },
       {
         "par": "NZDUSD",
-        "preco": "0.53451"
+        "preco": "0.53632"
       },
       {
         "par": "AUDUSD",
-        "preco": "0.65225"
+        "preco": "0.64360"
       },
       {
         "par": "GBPUSD",
-        "preco": "1.28482"
+        "preco": "1.28454"
       },
       {
         "par": "EURUSD",
-        "preco": "1.07424"
+        "preco": "1.07621"
       }
     ],
     "estatisticas": {
@@ -1407,6 +1956,36 @@
     },
     "historico": [],
     "acoes_recentes": [
+      {
+        "quando": "2026-12-15T19:43:33",
+        "acao": "SEM SINAL",
+        "detalhe": "USDJPY @ 161.74500"
+      },
+      {
+        "quando": "2026-12-15T19:43:33",
+        "acao": "SEM SINAL",
+        "detalhe": "NZDUSD @ 0.53632"
+      },
+      {
+        "quando": "2026-12-15T19:43:33",
+        "acao": "SEM SINAL",
+        "detalhe": "AUDUSD @ 0.64360"
+      },
+      {
+        "quando": "2026-12-15T19:43:33",
+        "acao": "SEM SINAL",
+        "detalhe": "GBPUSD @ 1.28454"
+      },
+      {
+        "quando": "2026-12-15T19:43:33",
+        "acao": "SEM SINAL",
+        "detalhe": "EURUSD @ 1.07621"
+      },
+      {
+        "quando": "2026-12-15T19:43:33",
+        "acao": "CONECTADO",
+        "detalhe": "conta 114051600 (MetaQuotes-Demo) | saldo 100000.00 USD"
+      },
       {
         "quando": "2026-12-14T19:43:06",
         "acao": "SEM SINAL",
@@ -1426,39 +2005,9 @@
         "quando": "2026-12-14T19:43:06",
         "acao": "SEM SINAL",
         "detalhe": "GBPUSD @ 1.28482"
-      },
-      {
-        "quando": "2026-12-14T19:43:06",
-        "acao": "SEM SINAL",
-        "detalhe": "EURUSD @ 1.07424"
-      },
-      {
-        "quando": "2026-12-14T19:43:06",
-        "acao": "CONECTADO",
-        "detalhe": "conta 114051600 (MetaQuotes-Demo) | saldo 100000.00 USD"
-      },
-      {
-        "quando": "2026-12-12T19:43:06",
-        "acao": "SEM SINAL",
-        "detalhe": "USDJPY @ 161.37900"
-      },
-      {
-        "quando": "2026-12-12T19:43:06",
-        "acao": "SEM SINAL",
-        "detalhe": "NZDUSD @ 0.53823"
-      },
-      {
-        "quando": "2026-12-12T19:43:06",
-        "acao": "SEM SINAL",
-        "detalhe": "AUDUSD @ 0.65225"
-      },
-      {
-        "quando": "2026-12-12T19:43:06",
-        "acao": "SEM SINAL",
-        "detalhe": "GBPUSD @ 1.29192"
       }
     ],
-    "ultima_execucao": "2026-12-14T19:43:06",
+    "ultima_execucao": "2026-12-15T19:43:33",
     "estrategia": "SMA 20/100 + RSI(14) no diário · stop 2×ATR · alvo 2R",
     "pares": [
       "EURUSD",
